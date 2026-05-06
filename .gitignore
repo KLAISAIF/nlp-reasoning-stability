@@ -1,0 +1,37 @@
+# Local secrets
+.env
+*.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Large downloaded archives and raw benchmark copies
+*.zip
+data/raw/
+gsm8k/
+math-main/
+SVAMP-main/
+
+# Large generated pipeline artifacts
+data/processed/*.jsonl
+data/processed_backup_before_math_svamp/
+
+# Keep the milestone demo input small enough to review if explicitly added later.
+!data/processed/milestone_2300_input.jsonl
+
+# API outputs/logs can be regenerated and may contain paid-run traces.
+results/*.json
+results/*.jsonl
+results/*_eval/
+
+# Keep compact final milestone reports for collaborators.
+!results/milestone_2300_comparison_summary.json
+!results/milestone_2300_openai_eval/
+!results/milestone_2300_openai_eval/evaluation_report.json
+!results/milestone_2300_claude_sonnet_eval/
+!results/milestone_2300_claude_sonnet_eval/evaluation_report.json
+
+# Office temp files
+~$*.docx
+~$*.pptx

@@ -1,0 +1,51 @@
+[
+  {
+    "model": "GPT-4o",
+    "total": 2300,
+    "correct": 1575,
+    "accuracy": 0.6848,
+    "by_dataset": {
+      "gsm8k": 0.839,
+      "math": 0.2758,
+      "svamp": 0.9386
+    },
+    "by_perturbation": {
+      "extended_context": 0.6957,
+      "irrelevant_info": 0.6761,
+      "original": 0.6783,
+      "paraphrase": 0.7,
+      "sentence_reordering": 0.6739
+    },
+    "usage": {
+      "prompt_tokens": 200909,
+      "completion_tokens": 381489,
+      "total_tokens": 582398
+    },
+    "estimated_cost_usd": 4.3172
+  },
+  {
+    "model": "Claude Sonnet 4.6",
+    "total": 2300,
+    "correct": 1786,
+    "accuracy": 0.7765,
+    "by_dataset": {
+      "gsm8k": 0.9195,
+      "math": 0.5412,
+      "svamp": 0.868
+    },
+    "by_perturbation": {
+      "extended_context": 0.787,
+      "irrelevant_info": 0.7913,
+      "original": 0.7717,
+      "paraphrase": 0.7652,
+      "sentence_reordering": 0.7674
+    },
+    "usage": {
+      "input_tokens": 214438,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 267997
+    },
+    "estimated_cost_usd": 4.6633
+  }
+]

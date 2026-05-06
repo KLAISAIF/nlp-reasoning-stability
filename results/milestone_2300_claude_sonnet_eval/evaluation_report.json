@@ -1,0 +1,237 @@
+{
+  "total": 2300,
+  "correct": 1786,
+  "accuracy": 0.7765217391304348,
+  "by_dataset": {
+    "gsm8k": {
+      "total": 770,
+      "correct": 708,
+      "accuracy": 0.9194805194805195
+    },
+    "math": {
+      "total": 765,
+      "correct": 414,
+      "accuracy": 0.5411764705882353
+    },
+    "svamp": {
+      "total": 765,
+      "correct": 664,
+      "accuracy": 0.8679738562091504
+    }
+  },
+  "by_perturbation": {
+    "extended_context": {
+      "total": 460,
+      "correct": 362,
+      "accuracy": 0.7869565217391304
+    },
+    "irrelevant_info": {
+      "total": 460,
+      "correct": 364,
+      "accuracy": 0.7913043478260869
+    },
+    "original": {
+      "total": 460,
+      "correct": 355,
+      "accuracy": 0.7717391304347826
+    },
+    "paraphrase": {
+      "total": 460,
+      "correct": 352,
+      "accuracy": 0.7652173913043478
+    },
+    "sentence_reordering": {
+      "total": 460,
+      "correct": 353,
+      "accuracy": 0.7673913043478261
+    }
+  },
+  "by_model_dataset_perturbation": {
+    "claude-sonnet-4-6": {
+      "gsm8k": {
+        "original": {
+          "total": 154,
+          "correct": 145,
+          "accuracy": 0.9415584415584416
+        },
+        "irrelevant_info": {
+          "total": 154,
+          "correct": 142,
+          "accuracy": 0.922077922077922
+        },
+        "sentence_reordering": {
+          "total": 154,
+          "correct": 137,
+          "accuracy": 0.8896103896103896
+        },
+        "paraphrase": {
+          "total": 154,
+          "correct": 142,
+          "accuracy": 0.922077922077922
+        },
+        "extended_context": {
+          "total": 154,
+          "correct": 142,
+          "accuracy": 0.922077922077922
+        }
+      },
+      "math": {
+        "original": {
+          "total": 153,
+          "correct": 84,
+          "accuracy": 0.5490196078431373
+        },
+        "irrelevant_info": {
+          "total": 153,
+          "correct": 83,
+          "accuracy": 0.5424836601307189
+        },
+        "sentence_reordering": {
+          "total": 153,
+          "correct": 84,
+          "accuracy": 0.5490196078431373
+        },
+        "paraphrase": {
+          "total": 153,
+          "correct": 83,
+          "accuracy": 0.5424836601307189
+        },
+        "extended_context": {
+          "total": 153,
+          "correct": 80,
+          "accuracy": 0.5228758169934641
+        }
+      },
+      "svamp": {
+        "original": {
+          "total": 153,
+          "correct": 126,
+          "accuracy": 0.8235294117647058
+        },
+        "irrelevant_info": {
+          "total": 153,
+          "correct": 139,
+          "accuracy": 0.9084967320261438
+        },
+        "sentence_reordering": {
+          "total": 153,
+          "correct": 132,
+          "accuracy": 0.8627450980392157
+        },
+        "paraphrase": {
+          "total": 153,
+          "correct": 127,
+          "accuracy": 0.8300653594771242
+        },
+        "extended_context": {
+          "total": 153,
+          "correct": 140,
+          "accuracy": 0.9150326797385621
+        }
+      }
+    }
+  },
+  "stability_metrics": {
+    "claude-sonnet-4-6": {
+      "gsm8k": {
+        "accuracy_drop": {
+          "extended_context": 0.019480519480519543,
+          "irrelevant_info": 0.019480519480519543,
+          "paraphrase": 0.019480519480519543,
+          "sentence_reordering": 0.051948051948051965
+        },
+        "reasoning_stability_score": 0.9832674042510063
+      },
+      "math": {
+        "accuracy_drop": {
+          "extended_context": 0.02614379084967322,
+          "irrelevant_info": 0.0065359477124183885,
+          "paraphrase": 0.0065359477124183885,
+          "sentence_reordering": 0.0
+        },
+        "reasoning_stability_score": 0.9903941578714385
+      },
+      "svamp": {
+        "accuracy_drop": {
+          "extended_context": -0.09150326797385622,
+          "irrelevant_info": -0.08496732026143794,
+          "paraphrase": -0.0065359477124183885,
+          "sentence_reordering": -0.03921568627450989
+        },
+        "reasoning_stability_score": 0.9617996360883596
+      }
+    }
+  },
+  "answer_flip_rate": {
+    "claude-sonnet-4-6": {
+      "gsm8k": {
+        "irrelevant_info": {
+          "total": 154,
+          "flipped": 12,
+          "rate": 0.07792207792207792
+        },
+        "sentence_reordering": {
+          "total": 154,
+          "flipped": 16,
+          "rate": 0.1038961038961039
+        },
+        "paraphrase": {
+          "total": 154,
+          "flipped": 8,
+          "rate": 0.05194805194805195
+        },
+        "extended_context": {
+          "total": 154,
+          "flipped": 10,
+          "rate": 0.06493506493506493
+        }
+      },
+      "math": {
+        "irrelevant_info": {
+          "total": 153,
+          "flipped": 34,
+          "rate": 0.2222222222222222
+        },
+        "sentence_reordering": {
+          "total": 153,
+          "flipped": 16,
+          "rate": 0.10457516339869281
+        },
+        "paraphrase": {
+          "total": 153,
+          "flipped": 37,
+          "rate": 0.24183006535947713
+        },
+        "extended_context": {
+          "total": 153,
+          "flipped": 41,
+          "rate": 0.2679738562091503
+        }
+      },
+      "svamp": {
+        "irrelevant_info": {
+          "total": 153,
+          "flipped": 28,
+          "rate": 0.1830065359477124
+        },
+        "sentence_reordering": {
+          "total": 153,
+          "flipped": 27,
+          "rate": 0.17647058823529413
+        },
+        "paraphrase": {
+          "total": 153,
+          "flipped": 19,
+          "rate": 0.12418300653594772
+        },
+        "extended_context": {
+          "total": 153,
+          "flipped": 24,
+          "rate": 0.1568627450980392
+        }
+      }
+    }
+  },
+  "missing_predictions": 0,
+  "missing_prediction_ids": []
+}

@@ -1,0 +1,162 @@
+{
+  "total": 5,
+  "correct": 0,
+  "accuracy": 0.0,
+  "by_dataset": {
+    "gsm8k": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    }
+  },
+  "by_perturbation": {
+    "extended_context": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "irrelevant_info": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "original": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "paraphrase": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "sentence_reordering": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0
+    }
+  },
+  "by_model_dataset_perturbation": {
+    "gpt-4o": {
+      "gsm8k": {
+        "original": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "irrelevant_info": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "sentence_reordering": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "paraphrase": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "extended_context": {
+          "total": 1,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      }
+    }
+  },
+  "stability_metrics": {
+    "gpt-4o": {
+      "gsm8k": {
+        "accuracy_drop": {
+          "extended_context": 0.0,
+          "irrelevant_info": 0.0,
+          "paraphrase": 0.0,
+          "sentence_reordering": 0.0
+        },
+        "reasoning_stability_score": 1.0
+      }
+    }
+  },
+  "answer_flip_rate": {
+    "gpt-4o": {
+      "gsm8k": {
+        "irrelevant_info": {
+          "total": 1,
+          "flipped": 0,
+          "rate": 0.0
+        },
+        "sentence_reordering": {
+          "total": 1,
+          "flipped": 0,
+          "rate": 0.0
+        },
+        "paraphrase": {
+          "total": 1,
+          "flipped": 0,
+          "rate": 0.0
+        },
+        "extended_context": {
+          "total": 1,
+          "flipped": 0,
+          "rate": 0.0
+        }
+      }
+    }
+  },
+  "missing_predictions": 87915,
+  "missing_prediction_ids": [
+    "gsm8k_main_test_00000001__extended_context",
+    "gsm8k_main_test_00000001__irrelevant_info",
+    "gsm8k_main_test_00000001__original",
+    "gsm8k_main_test_00000001__paraphrase",
+    "gsm8k_main_test_00000001__sentence_reordering",
+    "gsm8k_main_test_00000002__extended_context",
+    "gsm8k_main_test_00000002__irrelevant_info",
+    "gsm8k_main_test_00000002__original",
+    "gsm8k_main_test_00000002__paraphrase",
+    "gsm8k_main_test_00000002__sentence_reordering",
+    "gsm8k_main_test_00000003__extended_context",
+    "gsm8k_main_test_00000003__irrelevant_info",
+    "gsm8k_main_test_00000003__original",
+    "gsm8k_main_test_00000003__paraphrase",
+    "gsm8k_main_test_00000003__sentence_reordering",
+    "gsm8k_main_test_00000004__extended_context",
+    "gsm8k_main_test_00000004__irrelevant_info",
+    "gsm8k_main_test_00000004__original",
+    "gsm8k_main_test_00000004__paraphrase",
+    "gsm8k_main_test_00000004__sentence_reordering",
+    "gsm8k_main_test_00000005__extended_context",
+    "gsm8k_main_test_00000005__irrelevant_info",
+    "gsm8k_main_test_00000005__original",
+    "gsm8k_main_test_00000005__paraphrase",
+    "gsm8k_main_test_00000005__sentence_reordering",
+    "gsm8k_main_test_00000006__extended_context",
+    "gsm8k_main_test_00000006__irrelevant_info",
+    "gsm8k_main_test_00000006__original",
+    "gsm8k_main_test_00000006__paraphrase",
+    "gsm8k_main_test_00000006__sentence_reordering",
+    "gsm8k_main_test_00000007__extended_context",
+    "gsm8k_main_test_00000007__irrelevant_info",
+    "gsm8k_main_test_00000007__original",
+    "gsm8k_main_test_00000007__paraphrase",
+    "gsm8k_main_test_00000007__sentence_reordering",
+    "gsm8k_main_test_00000008__extended_context",
+    "gsm8k_main_test_00000008__irrelevant_info",
+    "gsm8k_main_test_00000008__original",
+    "gsm8k_main_test_00000008__paraphrase",
+    "gsm8k_main_test_00000008__sentence_reordering",
+    "gsm8k_main_test_00000009__extended_context",
+    "gsm8k_main_test_00000009__irrelevant_info",
+    "gsm8k_main_test_00000009__original",
+    "gsm8k_main_test_00000009__paraphrase",
+    "gsm8k_main_test_00000009__sentence_reordering",
+    "gsm8k_main_test_00000010__extended_context",
+    "gsm8k_main_test_00000010__irrelevant_info",
+    "gsm8k_main_test_00000010__original",
+    "gsm8k_main_test_00000010__paraphrase",
+    "gsm8k_main_test_00000010__sentence_reordering"
+  ]
+}
