@@ -190,8 +190,11 @@ def run_with_retries(args, row):
                 dry_run=args.dry_run,
             )
             return response, raw_response, attempt
-        except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, RuntimeError, ValueError) as exc:
-            last_error = str(exc)
+        except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError,
+                RuntimeError, ValueError, OSError, ConnectionError,
+                __import__("http").client.RemoteDisconnected,
+                __import__("http").client.IncompleteRead) as exc:
+            last_error = f"{type(exc).__name__}: {exc}"
             if attempt <= args.retries:
                 time.sleep(args.retry_delay * attempt)
             else:
@@ -227,6 +230,8 @@ def main():
     parser.add_argument("--temperature", type=float, default=0.0)
     parser.add_argument("--retries", type=int, default=3)
     parser.add_argument("--retry-delay", type=float, default=2.0)
+    parser.add_argument("--call-delay", type=float, default=0.0,
+                        help="Seconds to sleep between calls (for rate-limit-restricted APIs).")
     parser.add_argument("--timeout", type=int, default=60)
     parser.add_argument("--dry-run", action="store_true", help="Validate the pipeline without making API calls.")
     args = parser.parse_args()
@@ -274,6 +279,10 @@ def main():
         except RuntimeError as exc:
             append_log(args.log, {**event_base, "event": "error", "error": str(exc), "time": time.time()})
             print(f"Failed: {row['input_id']} -- {exc}")
+
+        # Inter-call delay (useful for free-tier rate-limited APIs like Gemini)
+        if args.call_delay > 0:
+            time.sleep(args.call_delay)
 
     print(f"Finished. Requests attempted: {attempted}. New outputs saved: {processed}. Output file: {args.output}")
 

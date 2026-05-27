@@ -1,0 +1,3776 @@
+[
+  {
+    "id": "gsm8k_main_test_00000000",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000001",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000002",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000003",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000004",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000005",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000006",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000007",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000008",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000009",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000010",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000011",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000012",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000013",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000014",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000015",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000016",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000017",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000018",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000019",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000020",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000021",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000022",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000023",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000024",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000025",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000026",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000027",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000028",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000029",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000030",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000031",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000032",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000033",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000034",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000035",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000036",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000037",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000038",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000039",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000040",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000041",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000042",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000043",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000044",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000045",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000046",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000047",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000048",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "gsm8k_main_test_00000049",
+    "dataset": "gsm8k",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000000",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000001",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000002",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000003",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000004",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000005",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000006",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000007",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000008",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000009",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000010",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000011",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000012",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000013",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000014",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000015",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000016",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000017",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000018",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000019",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000020",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000021",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000022",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000023",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000024",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000025",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000026",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000027",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000028",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000029",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000030",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000031",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000032",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000033",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000034",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000035",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000036",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000037",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000038",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000039",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000040",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000041",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000042",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000043",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000044",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000045",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000046",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000047",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000048",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000049",
+    "dataset": "math",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": [],
+        "note": "single-sentence original, SR exempt"
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000000",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000001",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000002",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000003",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000004",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000005",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000006",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000007",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000008",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000009",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000010",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000011",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000012",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000013",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000014",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000015",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000016",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000017",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000018",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000019",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000020",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000021",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000022",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000023",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000024",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000025",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000026",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000027",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000028",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000029",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000030",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000031",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000032",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000033",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000034",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000035",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000036",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000037",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000038",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000039",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000040",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000041",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000042",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000043",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000044",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000045",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000046",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000047",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000048",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  },
+  {
+    "id": "svamp_main_all_00000049",
+    "dataset": "svamp",
+    "generated_by": "claude-sonnet-4-6",
+    "overall_ok": true,
+    "issues": [],
+    "per_variant": {
+      "II": {
+        "ok": true,
+        "issues": []
+      },
+      "SR": {
+        "ok": true,
+        "issues": []
+      },
+      "PP": {
+        "ok": true,
+        "issues": []
+      },
+      "EC": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  }
+]

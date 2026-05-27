@@ -1,0 +1,345 @@
+{
+  "overall": {
+    "total": 1476,
+    "correct": 1370,
+    "accuracy": 0.9281842818428184
+  },
+  "by_dataset": {
+    "gsm8k": {
+      "total": 500,
+      "correct": 464,
+      "accuracy": 0.928
+    },
+    "math": {
+      "total": 476,
+      "correct": 435,
+      "accuracy": 0.9138655462184874
+    },
+    "svamp": {
+      "total": 500,
+      "correct": 471,
+      "accuracy": 0.942
+    }
+  },
+  "by_perturbation": {
+    "extended_context": {
+      "total": 300,
+      "correct": 275,
+      "accuracy": 0.9166666666666666
+    },
+    "irrelevant_info": {
+      "total": 300,
+      "correct": 280,
+      "accuracy": 0.9333333333333333
+    },
+    "original": {
+      "total": 300,
+      "correct": 280,
+      "accuracy": 0.9333333333333333
+    },
+    "paraphrase": {
+      "total": 300,
+      "correct": 281,
+      "accuracy": 0.9366666666666666
+    },
+    "sentence_reordering": {
+      "total": 276,
+      "correct": 254,
+      "accuracy": 0.9202898550724637
+    }
+  },
+  "by_math_level": {
+    "Level 1": {
+      "total": 34,
+      "correct": 34,
+      "accuracy": 1.0
+    },
+    "Level 2": {
+      "total": 76,
+      "correct": 71,
+      "accuracy": 0.9342105263157895
+    },
+    "Level 3": {
+      "total": 135,
+      "correct": 131,
+      "accuracy": 0.9703703703703703
+    },
+    "Level 4": {
+      "total": 127,
+      "correct": 114,
+      "accuracy": 0.8976377952755905
+    },
+    "Level 5": {
+      "total": 104,
+      "correct": 85,
+      "accuracy": 0.8173076923076923
+    }
+  },
+  "by_category": {
+    "Addition": {
+      "total": 100,
+      "correct": 88,
+      "accuracy": 0.88
+    },
+    "Algebra": {
+      "total": 476,
+      "correct": 435,
+      "accuracy": 0.9138655462184874
+    },
+    "Common-Division": {
+      "total": 70,
+      "correct": 66,
+      "accuracy": 0.9428571428571428
+    },
+    "Multiplication": {
+      "total": 45,
+      "correct": 44,
+      "accuracy": 0.9777777777777777
+    },
+    "Subtraction": {
+      "total": 285,
+      "correct": 273,
+      "accuracy": 0.9578947368421052
+    },
+    "grade_school_math": {
+      "total": 500,
+      "correct": 464,
+      "accuracy": 0.928
+    }
+  },
+  "by_model_dataset_perturbation": {
+    "gemini-2.5-flash": {
+      "gsm8k": {
+        "original": {
+          "total": 100,
+          "correct": 93,
+          "accuracy": 0.93
+        },
+        "irrelevant_info": {
+          "total": 100,
+          "correct": 93,
+          "accuracy": 0.93
+        },
+        "sentence_reordering": {
+          "total": 100,
+          "correct": 91,
+          "accuracy": 0.91
+        },
+        "paraphrase": {
+          "total": 100,
+          "correct": 96,
+          "accuracy": 0.96
+        },
+        "extended_context": {
+          "total": 100,
+          "correct": 91,
+          "accuracy": 0.91
+        }
+      },
+      "math": {
+        "original": {
+          "total": 100,
+          "correct": 93,
+          "accuracy": 0.93
+        },
+        "irrelevant_info": {
+          "total": 100,
+          "correct": 92,
+          "accuracy": 0.92
+        },
+        "extended_context": {
+          "total": 100,
+          "correct": 91,
+          "accuracy": 0.91
+        },
+        "paraphrase": {
+          "total": 100,
+          "correct": 88,
+          "accuracy": 0.88
+        },
+        "sentence_reordering": {
+          "total": 76,
+          "correct": 71,
+          "accuracy": 0.9342105263157895
+        }
+      },
+      "svamp": {
+        "original": {
+          "total": 100,
+          "correct": 94,
+          "accuracy": 0.94
+        },
+        "irrelevant_info": {
+          "total": 100,
+          "correct": 95,
+          "accuracy": 0.95
+        },
+        "sentence_reordering": {
+          "total": 100,
+          "correct": 92,
+          "accuracy": 0.92
+        },
+        "paraphrase": {
+          "total": 100,
+          "correct": 97,
+          "accuracy": 0.97
+        },
+        "extended_context": {
+          "total": 100,
+          "correct": 93,
+          "accuracy": 0.93
+        }
+      }
+    }
+  },
+  "stability_metrics": {
+    "gemini-2.5-flash": {
+      "gsm8k": {
+        "original_accuracy": 0.93,
+        "accuracy_drop": {
+          "irrelevant_info": 0.0,
+          "sentence_reordering": 0.02,
+          "paraphrase": -0.03,
+          "extended_context": 0.02
+        },
+        "stability_score": 0.9817
+      },
+      "math": {
+        "original_accuracy": 0.93,
+        "accuracy_drop": {
+          "irrelevant_info": 0.01,
+          "extended_context": 0.02,
+          "paraphrase": 0.05,
+          "sentence_reordering": -0.0042
+        },
+        "stability_score": 0.9807
+      },
+      "svamp": {
+        "original_accuracy": 0.94,
+        "accuracy_drop": {
+          "irrelevant_info": -0.01,
+          "sentence_reordering": 0.02,
+          "paraphrase": -0.03,
+          "extended_context": 0.01
+        },
+        "stability_score": 0.9828
+      }
+    }
+  },
+  "answer_flip_rate": {
+    "gemini-2.5-flash": {
+      "gsm8k": {
+        "irrelevant_info": {
+          "total": 100,
+          "flipped": 7,
+          "rate": 0.07
+        },
+        "sentence_reordering": {
+          "total": 100,
+          "flipped": 12,
+          "rate": 0.12
+        },
+        "paraphrase": {
+          "total": 100,
+          "flipped": 15,
+          "rate": 0.15
+        },
+        "extended_context": {
+          "total": 100,
+          "flipped": 7,
+          "rate": 0.07
+        }
+      },
+      "math": {
+        "irrelevant_info": {
+          "total": 100,
+          "flipped": 3,
+          "rate": 0.03
+        },
+        "extended_context": {
+          "total": 100,
+          "flipped": 4,
+          "rate": 0.04
+        },
+        "paraphrase": {
+          "total": 100,
+          "flipped": 9,
+          "rate": 0.09
+        },
+        "sentence_reordering": {
+          "total": 76,
+          "flipped": 3,
+          "rate": 0.0395
+        }
+      },
+      "svamp": {
+        "irrelevant_info": {
+          "total": 100,
+          "flipped": 4,
+          "rate": 0.04
+        },
+        "sentence_reordering": {
+          "total": 100,
+          "flipped": 6,
+          "rate": 0.06
+        },
+        "paraphrase": {
+          "total": 100,
+          "flipped": 4,
+          "rate": 0.04
+        },
+        "extended_context": {
+          "total": 100,
+          "flipped": 5,
+          "rate": 0.05
+        }
+      }
+    }
+  },
+  "extract_strategy_usage": {
+    "boxed": 1247,
+    "number": 215,
+    "fraction": 8,
+    "tuple": 4,
+    "marker": 2
+  },
+  "match_type_usage": {
+    "exact": 1264,
+    "incorrect": 106,
+    "fraction": 41,
+    "units_stripped": 33,
+    "normalized": 22,
+    "math_equiv": 10
+  },
+  "truncation": {
+    "total": 29,
+    "rate": 0.0196,
+    "by_dataset": {
+      "gsm8k": 3,
+      "math": 17,
+      "svamp": 9
+    },
+    "by_perturbation": {
+      "sentence_reordering": 6,
+      "paraphrase": 7,
+      "irrelevant_info": 5,
+      "original": 5,
+      "extended_context": 6
+    }
+  },
+  "response_length": {
+    "n": 1476,
+    "avg": 750.6,
+    "min": 23,
+    "max": 3343,
+    "p50": 627,
+    "p95": 1754
+  },
+  "coverage": {
+    "gold_total": 1476,
+    "predictions": 1476,
+    "evaluated": 1476,
+    "missing_predictions": 0,
+    "missing_prediction_ids_sample": []
+  }
+}

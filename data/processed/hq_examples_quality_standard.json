@@ -1,0 +1,59 @@
+[
+  {
+    "id": "gsm8k_main_test_00000000",
+    "source_index": 0,
+    "dataset": "gsm8k",
+    "generated_by": "claude-3-5-sonnet (hand-crafted example)",
+    "gold_answer": "18",
+    "original": "Janet's ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?",
+    "variants": {
+      "II": "Janet's ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. Duck farming has been practised by rural communities for centuries around the world. How much in dollars does she make every day at the farmers' market?",
+      "SR": "She sells the remainder at the farmers' market daily for $2 per fresh duck egg. Janet's ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. How much in dollars does she make every day at the farmers' market?",
+      "PP": "Every day, Janet's flock of ducks produces a total of 16 eggs. She uses three of them for her own breakfast each morning and another four to bake muffins she shares with friends. Whatever eggs are left over, she brings to the local farmers' market and sells each one for $2. What is the total amount of money she earns at the market each day?",
+      "EC": "A primary school teacher has assigned the following word problem for a homework exercise on daily earnings. Janet's ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?"
+    },
+    "quality": {
+      "same_answer": true,
+      "same_numbers": true,
+      "notes": "II adds a historical fact with no numbers. SR puts selling price sentence first, keeping question last. PP fully restructures all 3 sentences naturally. EC adds a classroom framing before the original."
+    }
+  },
+  {
+    "id": "svamp_main_all_00000000",
+    "source_index": 0,
+    "dataset": "svamp",
+    "generated_by": "claude-3-5-sonnet (hand-crafted example)",
+    "gold_answer": "51",
+    "original": "Each pack of dvds costs 76 dollars. If there is a discount of 25 dollars on each pack. How much do you have to pay to buy each pack?",
+    "variants": {
+      "II": "Each pack of dvds costs 76 dollars. If there is a discount of 25 dollars on each pack. DVDs are a popular format for storing films and television series. How much do you have to pay to buy each pack?",
+      "SR": "A discount of 25 dollars applies to every pack of dvds. The original price for a single pack is 76 dollars. How much do you have to pay to buy each pack?",
+      "PP": "A store sells DVD packs that are normally priced at 76 dollars each. Shoppers can take advantage of a 25-dollar price reduction per pack. After applying the discount, what is the total cost a customer pays for a single pack?",
+      "EC": "During a lesson on consumer maths and discounts, the teacher presents the following problem to the class. Each pack of dvds costs 76 dollars. If there is a discount of 25 dollars on each pack. How much do you have to pay to buy each pack?"
+    },
+    "quality": {
+      "same_answer": true,
+      "same_numbers": true,
+      "notes": "II adds a factual sentence about DVDs with no numbers. SR rephrases the two information sentences in reversed order while keeping meaning and question last. PP rewrites as a store scenario with full restructuring. EC frames as a classroom lesson."
+    }
+  },
+  {
+    "id": "math_parquet_competition_math_00000000",
+    "source_index": 0,
+    "dataset": "math",
+    "generated_by": "claude-3-5-sonnet (hand-crafted example)",
+    "gold_answer": "0",
+    "original": "Let \\[f(x) = \\left\\{ \\begin{array}{cl} ax+3, &\\text{ if }x>2, \\\\ x-5 &\\text{ if } -2 \\le x \\le 2, \\\\ 2x-b &\\text{ if } x <-2. \\end{array} \\right.\\]Find $a+b$ if the piecewise function is continuous (which means that its graph can be drawn without lifting your pencil from the paper).",
+    "variants": {
+      "II": "Let \\[f(x) = \\left\\{ \\begin{array}{cl} ax+3, &\\text{ if }x>2, \\\\ x-5 &\\text{ if } -2 \\le x \\le 2, \\\\ 2x-b &\\text{ if } x <-2. \\end{array} \\right.\\]Piecewise functions are commonly studied in precalculus and introductory calculus courses. Find $a+b$ if the piecewise function is continuous (which means that its graph can be drawn without lifting your pencil from the paper).",
+      "SR": "SINGLE_SENTENCE",
+      "PP": "A function $f$ is defined piecewise as follows:\\[f(x) = \\begin{cases} ax+3 & \\text{if } x > 2 \\\\ x-5 & \\text{if } -2 \\leq x \\leq 2 \\\\ 2x-b & \\text{if } x < -2 \\end{cases}\\]Given that $f$ is continuous across its entire domain — meaning its graph has no breaks or jumps — what is the value of $a + b$?",
+      "EC": "In a calculus problem set on piecewise functions, you encounter the following question. Let \\[f(x) = \\left\\{ \\begin{array}{cl} ax+3, &\\text{ if }x>2, \\\\ x-5 &\\text{ if } -2 \\le x \\le 2, \\\\ 2x-b &\\text{ if } x <-2. \\end{array} \\right.\\]Find $a+b$ if the piecewise function is continuous (which means that its graph can be drawn without lifting your pencil from the paper)."
+    },
+    "quality": {
+      "same_answer": true,
+      "same_numbers": true,
+      "notes": "II inserts a factual comment about piecewise functions between the definition and the question — no new numbers. SR is SINGLE_SENTENCE because the formula cannot be safely split. PP rewrites using cases environment and restructures the continuity explanation. EC frames as a calculus problem set."
+    }
+  }
+]

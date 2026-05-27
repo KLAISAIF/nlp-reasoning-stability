@@ -35,3 +35,20 @@ results/*_eval/
 # Office temp files
 ~$*.docx
 ~$*.pptx
+
+# Local export/package duplicates
+NLP_Project_FinalSubmission/
+NLP_Project_FinalSubmission*.rar
+NLP_Project_FinalSubmission*.zip*
+NLP_FinalSubmission*.zip*
+archive*.zip
+math-main*.zip
+SVAMP-main.zip
+
+# Unpacked Office internals generated during inspection
+guide/qa_unpacked/
+
+# Intermediate HQ API run logs/backups; final reports are tracked selectively.
+results/hq/*.log.jsonl
+results/hq/*before_rerun.json
+results/hq/*FAILED*

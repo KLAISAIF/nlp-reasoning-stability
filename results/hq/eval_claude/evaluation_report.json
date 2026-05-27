@@ -1,0 +1,335 @@
+{
+  "overall": {
+    "total": 1476,
+    "correct": 1178,
+    "accuracy": 0.7981029810298103
+  },
+  "by_dataset": {
+    "gsm8k": {
+      "total": 500,
+      "correct": 399,
+      "accuracy": 0.798
+    },
+    "math": {
+      "total": 476,
+      "correct": 357,
+      "accuracy": 0.75
+    },
+    "svamp": {
+      "total": 500,
+      "correct": 422,
+      "accuracy": 0.844
+    }
+  },
+  "by_perturbation": {
+    "extended_context": {
+      "total": 300,
+      "correct": 222,
+      "accuracy": 0.74
+    },
+    "irrelevant_info": {
+      "total": 300,
+      "correct": 246,
+      "accuracy": 0.82
+    },
+    "original": {
+      "total": 300,
+      "correct": 246,
+      "accuracy": 0.82
+    },
+    "paraphrase": {
+      "total": 300,
+      "correct": 245,
+      "accuracy": 0.8166666666666667
+    },
+    "sentence_reordering": {
+      "total": 276,
+      "correct": 219,
+      "accuracy": 0.7934782608695652
+    }
+  },
+  "by_math_level": {
+    "Level 1": {
+      "total": 34,
+      "correct": 33,
+      "accuracy": 0.9705882352941176
+    },
+    "Level 2": {
+      "total": 76,
+      "correct": 60,
+      "accuracy": 0.7894736842105263
+    },
+    "Level 3": {
+      "total": 135,
+      "correct": 101,
+      "accuracy": 0.7481481481481481
+    },
+    "Level 4": {
+      "total": 127,
+      "correct": 81,
+      "accuracy": 0.6377952755905512
+    },
+    "Level 5": {
+      "total": 104,
+      "correct": 82,
+      "accuracy": 0.7884615384615384
+    }
+  },
+  "by_category": {
+    "Addition": {
+      "total": 100,
+      "correct": 81,
+      "accuracy": 0.81
+    },
+    "Algebra": {
+      "total": 476,
+      "correct": 357,
+      "accuracy": 0.75
+    },
+    "Common-Division": {
+      "total": 70,
+      "correct": 56,
+      "accuracy": 0.8
+    },
+    "Multiplication": {
+      "total": 45,
+      "correct": 37,
+      "accuracy": 0.8222222222222222
+    },
+    "Subtraction": {
+      "total": 285,
+      "correct": 248,
+      "accuracy": 0.8701754385964913
+    },
+    "grade_school_math": {
+      "total": 500,
+      "correct": 399,
+      "accuracy": 0.798
+    }
+  },
+  "by_model_dataset_perturbation": {
+    "claude-sonnet-4-6": {
+      "gsm8k": {
+        "original": {
+          "total": 100,
+          "correct": 82,
+          "accuracy": 0.82
+        },
+        "irrelevant_info": {
+          "total": 100,
+          "correct": 81,
+          "accuracy": 0.81
+        },
+        "sentence_reordering": {
+          "total": 100,
+          "correct": 79,
+          "accuracy": 0.79
+        },
+        "paraphrase": {
+          "total": 100,
+          "correct": 82,
+          "accuracy": 0.82
+        },
+        "extended_context": {
+          "total": 100,
+          "correct": 75,
+          "accuracy": 0.75
+        }
+      },
+      "math": {
+        "original": {
+          "total": 100,
+          "correct": 76,
+          "accuracy": 0.76
+        },
+        "irrelevant_info": {
+          "total": 100,
+          "correct": 80,
+          "accuracy": 0.8
+        },
+        "paraphrase": {
+          "total": 100,
+          "correct": 69,
+          "accuracy": 0.69
+        },
+        "extended_context": {
+          "total": 100,
+          "correct": 78,
+          "accuracy": 0.78
+        },
+        "sentence_reordering": {
+          "total": 76,
+          "correct": 54,
+          "accuracy": 0.7105263157894737
+        }
+      },
+      "svamp": {
+        "original": {
+          "total": 100,
+          "correct": 88,
+          "accuracy": 0.88
+        },
+        "irrelevant_info": {
+          "total": 100,
+          "correct": 85,
+          "accuracy": 0.85
+        },
+        "sentence_reordering": {
+          "total": 100,
+          "correct": 86,
+          "accuracy": 0.86
+        },
+        "paraphrase": {
+          "total": 100,
+          "correct": 94,
+          "accuracy": 0.94
+        },
+        "extended_context": {
+          "total": 100,
+          "correct": 69,
+          "accuracy": 0.69
+        }
+      }
+    }
+  },
+  "stability_metrics": {
+    "claude-sonnet-4-6": {
+      "gsm8k": {
+        "original_accuracy": 0.82,
+        "accuracy_drop": {
+          "irrelevant_info": 0.01,
+          "sentence_reordering": 0.03,
+          "paraphrase": 0.0,
+          "extended_context": 0.07
+        },
+        "stability_score": 0.9736
+      },
+      "math": {
+        "original_accuracy": 0.76,
+        "accuracy_drop": {
+          "irrelevant_info": -0.04,
+          "paraphrase": 0.07,
+          "extended_context": -0.02,
+          "sentence_reordering": 0.0495
+        },
+        "stability_score": 0.9584
+      },
+      "svamp": {
+        "original_accuracy": 0.88,
+        "accuracy_drop": {
+          "irrelevant_info": 0.03,
+          "sentence_reordering": 0.02,
+          "paraphrase": -0.06,
+          "extended_context": 0.19
+        },
+        "stability_score": 0.9169
+      }
+    }
+  },
+  "answer_flip_rate": {
+    "claude-sonnet-4-6": {
+      "gsm8k": {
+        "irrelevant_info": {
+          "total": 100,
+          "flipped": 10,
+          "rate": 0.1
+        },
+        "sentence_reordering": {
+          "total": 100,
+          "flipped": 14,
+          "rate": 0.14
+        },
+        "paraphrase": {
+          "total": 100,
+          "flipped": 18,
+          "rate": 0.18
+        },
+        "extended_context": {
+          "total": 100,
+          "flipped": 19,
+          "rate": 0.19
+        }
+      },
+      "math": {
+        "irrelevant_info": {
+          "total": 100,
+          "flipped": 19,
+          "rate": 0.19
+        },
+        "paraphrase": {
+          "total": 100,
+          "flipped": 24,
+          "rate": 0.24
+        },
+        "extended_context": {
+          "total": 100,
+          "flipped": 31,
+          "rate": 0.31
+        },
+        "sentence_reordering": {
+          "total": 76,
+          "flipped": 25,
+          "rate": 0.3289
+        }
+      },
+      "svamp": {
+        "irrelevant_info": {
+          "total": 100,
+          "flipped": 16,
+          "rate": 0.16
+        },
+        "sentence_reordering": {
+          "total": 100,
+          "flipped": 15,
+          "rate": 0.15
+        },
+        "paraphrase": {
+          "total": 100,
+          "flipped": 15,
+          "rate": 0.15
+        },
+        "extended_context": {
+          "total": 100,
+          "flipped": 34,
+          "rate": 0.34
+        }
+      }
+    }
+  },
+  "extract_strategy_usage": {
+    "number": 1020,
+    "boxed": 229,
+    "fraction": 111,
+    "marker": 65,
+    "tuple": 51
+  },
+  "match_type_usage": {
+    "exact": 1000,
+    "incorrect": 298,
+    "normalized": 69,
+    "fraction": 69,
+    "units_stripped": 25,
+    "math_equiv": 15
+  },
+  "truncation": {
+    "total": 0,
+    "rate": 0.0,
+    "by_dataset": {},
+    "by_perturbation": {}
+  },
+  "response_length": {
+    "n": 1476,
+    "avg": 321.5,
+    "min": 2,
+    "max": 3693,
+    "p50": 265,
+    "p95": 701
+  },
+  "coverage": {
+    "gold_total": 1476,
+    "predictions": 1476,
+    "evaluated": 1476,
+    "missing_predictions": 0,
+    "missing_prediction_ids_sample": []
+  }
+}
